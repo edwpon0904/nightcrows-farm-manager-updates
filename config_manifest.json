@@ -1,9 +1,9 @@
 {
-  "version": "1.1.36",
-  "config_url": "https://raw.githubusercontent.com/edwpon0904/nightcrows-farm-manager-updates/main/map_library-v1.1.36.json",
-  "sha256": "8E0DE6AE837D31DF2B2893A82B8F2528E795B20CF4E90E4D90E95D516E7E64F3",
-  "size": 184528,
+  "version": "1.1.37",
+  "config_url": "https://raw.githubusercontent.com/edwpon0904/nightcrows-farm-manager-updates/main/map_library-v1.1.37.json",
+  "sha256": "067BDC6A2E2399CCD7D1FD174EB2C7005903701C840DEC0D506FB816250ADCC8",
+  "size": 184416,
   "notes": [
-    "??ng b? ?i?m v?o BF1, BF2, BF3, BF4 v? BF5 theo b? c?c Battlefront 5 card."
+    "Cập nhật điểm vào tâm chính xác của cả BF1, BF2, BF3, BF4 và BF5 theo bố cục Battlefront 5 card."
   ]
 }

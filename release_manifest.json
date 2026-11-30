@@ -1,12 +1,17 @@
 {
-  "version": "1.1.34",
-  "latest_version": "1.1.34",
+  "version": "1.1.35",
+  "latest_version": "1.1.35",
   "runtime": "ncfm-win-x64-py314-r1",
-  "package_name": "NightCrowsFarmManager-client-v1.1.34.zip",
-  "package_url": "https://github.com/edwpon0904/nightcrows-farm-manager-updates/releases/download/v1.1.34/NightCrowsFarmManager-client-v1.1.34.zip",
-  "sha256": "8DDF3195F062B571996B93623715D190AC84D731CFB4E77EFF4AD145757E5C07",
-  "size": 172209069,
+  "package_name": "NightCrowsFarmManager-client-v1.1.35.zip",
+  "package_url": "https://github.com/edwpon0904/nightcrows-farm-manager-updates/releases/download/v1.1.35/NightCrowsFarmManager-client-v1.1.35.zip",
+  "sha256": "26F0B53210DC8D3E0471E378CDBB453958398BEA94DA81976BE6B4DDAE4ABEA2",
+  "size": 172205080,
   "release_notes": {
+    "1.1.35": [
+      "Sửa click vào Battlefront: không còn phụ thuộc OCR chữ Enter vốn dễ trượt ở client thật.",
+      "Khóa click vào tâm chính xác của cả 5 nút BF1–BF5 và đồng bộ lại tọa độ thư viện phát hành.",
+      "Giữ nguyên farm, route, license và toàn bộ dữ liệu cá nhân trong thư mục data."
+    ],
     "1.1.31": [
       "Thêm lối vào BF5 đã replay/xác minh gồm 3 điểm click và đưa BF5 vào nhóm Battlefront.",
       "Xóa hoàn toàn nhóm map R cùng các lựa chọn R1-R7 khỏi ứng dụng.",
