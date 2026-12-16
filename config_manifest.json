@@ -1,9 +1,9 @@
 {
-  "version": "1.1.37",
-  "config_url": "https://raw.githubusercontent.com/edwpon0904/nightcrows-farm-manager-updates/main/map_library-v1.1.37.json",
-  "sha256": "067BDC6A2E2399CCD7D1FD174EB2C7005903701C840DEC0D506FB816250ADCC8",
-  "size": 184416,
+  "version": "1.1.38",
+  "config_url": "https://raw.githubusercontent.com/edwpon0904/nightcrows-farm-manager-updates/main/map_library-v1.1.38.json",
+  "sha256": "EE72D4B0C157614E27C20CD0C560D2E105B17C9520F6959ECA1A836BBBCDFE58",
+  "size": 185085,
   "notes": [
-    "Cập nhật điểm vào tâm chính xác của cả BF1, BF2, BF3, BF4 và BF5 theo bố cục Battlefront 5 card."
+    "Đổi ED97 thành ED112 và bổ sung lối vào ED118."
   ]
 }
