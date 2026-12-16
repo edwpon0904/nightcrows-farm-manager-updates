@@ -1,12 +1,17 @@
 {
-  "version": "1.1.35",
-  "latest_version": "1.1.35",
+  "version": "1.1.36",
+  "latest_version": "1.1.36",
   "runtime": "ncfm-win-x64-py314-r1",
-  "package_name": "NightCrowsFarmManager-client-v1.1.35.zip",
-  "package_url": "https://github.com/edwpon0904/nightcrows-farm-manager-updates/releases/download/v1.1.35/NightCrowsFarmManager-client-v1.1.35.zip",
-  "sha256": "26F0B53210DC8D3E0471E378CDBB453958398BEA94DA81976BE6B4DDAE4ABEA2",
-  "size": 172205080,
+  "package_name": "NightCrowsFarmManager-client-v1.1.36.zip",
+  "package_url": "https://github.com/edwpon0904/nightcrows-farm-manager-updates/releases/download/v1.1.36/NightCrowsFarmManager-client-v1.1.36.zip",
+  "sha256": "052AD243E6830412C779329DAC8D676C4E81AE36E12808A3FE58CB5A61A1D278",
+  "size": 172417479,
   "release_notes": {
+    "1.1.36": [
+      "Sửa lỗi vào ED90 khi route cá nhân cũ chỉ chứa 4 điểm và ghi đè route phát hành 6 điểm.",
+      "Tự bỏ qua route ED90 thiếu bước Menu, giữ nguyên file cá nhân và dùng route phát hành đầy đủ.",
+      "Giữ nguyên farm, route hợp lệ, license và dữ liệu cá nhân trong thư mục data."
+    ],
     "1.1.35": [
       "Sửa click vào Battlefront: không còn phụ thuộc OCR chữ Enter vốn dễ trượt ở client thật.",
       "Khóa click vào tâm chính xác của cả 5 nút BF1–BF5 và đồng bộ lại tọa độ thư viện phát hành.",
