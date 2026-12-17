@@ -1,12 +1,17 @@
 {
-  "version": "1.1.37",
-  "latest_version": "1.1.37",
+  "version": "1.1.38",
+  "latest_version": "1.1.38",
   "runtime": "ncfm-win-x64-py314-r1",
-  "package_name": "NightCrowsFarmManager-client-v1.1.37.zip",
-  "package_url": "https://github.com/edwpon0904/nightcrows-farm-manager-updates/releases/download/v1.1.37/NightCrowsFarmManager-client-v1.1.37.zip",
-  "sha256": "24DD8CA4A27545BD97B6134C77C8E6FB69963D87A0037AE492087E7750F3965F",
-  "size": 172425536,
+  "package_name": "NightCrowsFarmManager-client-v1.1.38.zip",
+  "package_url": "https://github.com/edwpon0904/nightcrows-farm-manager-updates/releases/download/v1.1.38/NightCrowsFarmManager-client-v1.1.38.zip",
+  "sha256": "C2829D6FE8C5F88776A279A33AB089CB0DDB4F50D827B5A9E44A50A6B20BE4BD",
+  "size": 172428931,
   "release_notes": {
+    "1.1.38": [
+      "Chọn vé mỗi lượt Invitation theo đúng năm mức trong game: x1, x5, x10, x20 hoặc x50. Tool xác nhận mức vé trước khi bấm Accept.",
+      "Tự nhập số lượt cho mỗi tab. Invitation dùng các cửa sổ đã tích trên Dashboard và chạy lần lượt nếu chọn cả hai tab.",
+      "Hiển thị kết quả theo tab và dừng đi vé trên tab thiếu vé cho mức đã chọn."
+    ],
     "1.1.37": [
       "Thay khu vực Donate bằng workflow đi vé Invitation.",
       "Chọn ngẫu nhiên buff, cửa và rương theo bánh răng trên màn hình. Khi gặp phòng 2 Stage, tool bấm OK để tiếp tục.",
@@ -462,5 +467,5 @@
       ]
     }
   ],
-  "notes": "v1.1.37 bổ sung đi vé Invitation và cập nhật map ED112, ED118."
+  "notes": "Tự nhập số lượt cho mỗi tab. Invitation dùng các cửa sổ đã tích trên Dashboard và chạy lần lượt nếu chọn cả hai tab."
 }
