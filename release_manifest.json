@@ -1,12 +1,16 @@
 {
-  "version": "1.1.39",
-  "latest_version": "1.1.39",
+  "version": "1.1.40",
+  "latest_version": "1.1.40",
   "runtime": "ncfm-win-x64-py314-r1",
-  "package_name": "NightCrowsFarmManager-client-v1.1.39.zip",
-  "package_url": "https://github.com/edwpon0904/nightcrows-farm-manager-updates/releases/download/v1.1.39/NightCrowsFarmManager-client-v1.1.39.zip",
-  "sha256": "3438624B25C9557EB33EA78DE4F4F24B533311527F37255034ABC706BCB1226D",
-  "size": 172429104,
+  "package_name": "NightCrowsFarmManager-client-v1.1.40.zip",
+  "package_url": "https://github.com/edwpon0904/nightcrows-farm-manager-updates/releases/download/v1.1.40/NightCrowsFarmManager-client-v1.1.40.zip",
+  "sha256": "AA5530FBE216C5B0985C8F33CB91E3EDED5A650C91193F13B1ED60B298EA6277",
+  "size": 172428700,
   "release_notes": {
+    "1.1.40": [
+      "Sửa lỗi Invitation dừng trước Accept dù x5 đã sáng và dòng Usable Tickets hiển thị 6. Tool xác nhận mức thưởng đang sáng trên hai khung hình liên tiếp của bảng Invitation.",
+      "Khi bấm Chạy Invitation lúc bảng chọn vé đã mở, tool tiếp tục ngay tại bảng đó."
+    ],
     "1.1.39": [
       "Bấm Chạy Invitation để tool tự TP về thành trên tab game đã tích, xác nhận menu NPC rồi mở vé. Nếu đã thấy menu NPC ở thành, tool mở vé ngay.",
       "Tự thoát Standby trước khi TP. Thời gian chuẩn bị về thành được tính riêng với thời gian đi ải."
@@ -471,5 +475,5 @@
       ]
     }
   ],
-  "notes": "Bấm Chạy Invitation để tool tự TP về thành trên tab game đã tích, xác nhận menu NPC rồi mở vé. Nếu đã thấy menu NPC ở thành, tool mở vé ngay."
+  "notes": "Sửa lỗi Invitation dừng trước Accept dù x5 đã sáng và dòng Usable Tickets hiển thị 6. Tool xác nhận mức thưởng đang sáng trên hai khung hình liên tiếp của bảng Invitation."
 }
